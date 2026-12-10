@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RepoPulse | GitHub Intelligence</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <h2>◈ Repo<span>Pulse</span></h2>
+        <p class="muted">DEVELOPER INTELLIGENCE</p>
+        <div class="nav active">◈ Dashboard</div>
+        <div class="nav">⌘ Repository Scanner</div>
+        <div class="nav">◉ Analytics</div>
+        <div class="nav">⚙ Intelligence</div>
+        <div class="side-bottom">SYSTEM ONLINE<br><span>VERSION 1.0.0</span></div>
+    </aside>
+
+    <main>
+        <header>
+            <div>
+                <p class="muted">GITHUB INTELLIGENCE PLATFORM</p>
+                <h1>Repository Overview</h1>
+            </div>
+            <div class="status">● SYSTEM READY</div>
+        </header>
+
+        <section class="hero">
+            <p class="muted">REPOSITORY ANALYZER</p>
+            <h2>See beyond the code.</h2>
+            <p>Analyze any public GitHub repository instantly.</p>
+            <div class="search">
+                <input id="repo" placeholder="https://github.com/username/repository">
+                <button id="scanBtn" onclick="scanRepo()">SCAN REPOSITORY ↗</button>
+            </div>
+            <p id="message"></p>
+        </section>
+
+        <section id="results" hidden>
+            <div class="repo-heading">
+                <div>
+                    <p class="muted">ANALYSIS RESULT</p>
+                    <h2 id="repoName">Repository</h2>
+                    <p id="description"></p>
+                    <a id="repoLink" target="_blank" rel="noopener">OPEN ON GITHUB ↗</a>
+                </div>
+                <div class="score">
+                    <strong id="health">0</strong>
+                    <span>HEALTH SCORE / 100</span>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat"><span>⭐ STARS</span><h2 id="stars">0</h2></div>
+                <div class="stat"><span>⑂ FORKS</span><h2 id="forks">0</h2></div>
+                <div class="stat"><span>◉ WATCHERS</span><h2 id="watchers">0</h2></div>
+                <div class="stat"><span>⚠ OPEN ISSUES</span><h2 id="issues">0</h2></div>
+            </div>
+
+            <div class="panels">
+                <div class="panel">
+                    <h3>LANGUAGE DISTRIBUTION</h3>
+                    <canvas id="languageChart"></canvas>
+                    <div id="languageList"></div>
+                </div>
+                <div class="panel details">
+                    <h3>REPOSITORY INTELLIGENCE</h3>
+                    <p>License <b id="license"></b></p>
+                    <p>Default branch <b id="branch"></b></p>
+                    <p>Contributors <b id="contributors"></b></p>
+                    <p>Releases <b id="releases"></b></p>
+                    <p>Last commit <b id="commit"></b></p>
+                    <p>Last updated <b id="updated"></b></p>
+                    <p>Repository size <b id="size"></b></p>
+                    <p>Archived <b id="archived"></b></p>
+                </div>
+            </div>
+        </section>
+        <footer>REPOPULSE © 2026 · SEE BEYOND THE CODE.</footer>
+    </main>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>
